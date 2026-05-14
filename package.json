@@ -2,12 +2,20 @@
   "name": "schemaless-sqlite",
   "version": "0.0.1",
   "description": "schemaless orm-like class to access a dynamic sqlite db",
+  "type": "module",
   "main": "dist/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "tsx src/index.ts",
     "dev": "tsx watch src/index.ts",
-    "build": "tsc"
+    "build": "tsc",
+    "example:create": "tsx src/examples/create.ts",
+    "example:update": "tsx src/examples/update.ts",
+    "example:find": "tsx src/examples/find.ts",
+    "example:column": "tsx src/examples/column.ts",
+    "example:integration": "tsx src/examples/integration.ts",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "format:check": "prettier --check \"src/**/*.ts\""
   },
   "repository": {
     "type": "git",
@@ -25,8 +33,15 @@
   },
   "homepage": "https://github.com/eralvarez/schemaless-sqlite#readme",
   "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
     "@types/node": "^25.7.0",
+    "@types/uuid": "^10.0.0",
+    "prettier": "^3.4.2",
     "tsx": "^4.21.0",
     "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "uuid": "^14.0.0"
   }
 }
